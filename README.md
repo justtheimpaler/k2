@@ -9,7 +9,7 @@
 - [Maven - Using Local Libraries](maven/using-local-libraries.md)
 - [Maven - Generating and Updating the Build Info](maven/generating-and-updating-the-build-info.md)
 - [Maven - Git Releases](maven/git-releases-using-maven.md)
-
+- [Git - Secondary Remote](git/setting-up-a-secondary-remote-for-a-git-project.md)
 
 
 
