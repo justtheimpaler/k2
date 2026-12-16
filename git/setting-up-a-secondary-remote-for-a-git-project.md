@@ -3,7 +3,7 @@
 Assumptions:
 
 - You have a repo and want to connect to a secondary repo
-- The secondary repository is created and fully setup
+- The secondary repository is created and fully set up
 - To avoid confusion the names of the branches between repos will be always different
 
 ### Add a secondary repository (as a remote) to this project:
