@@ -42,7 +42,7 @@ psql
 create user user1 password 'pass1';
 create database data with owner user1 template template0;
 revoke connect on database data from public;
-quit
+\q
 exit
 exit
 ```
